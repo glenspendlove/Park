@@ -24,7 +24,7 @@ The crop is intended to include Jerusalem-area terrain and land eastward for an 
 
 Use **File > Import new world > From height map**.
 
-Recommended first-test settings:
+Test 01 settings:
 
 - Map format: Minecraft 26.1 or later.
 - Invert: off.
@@ -36,12 +36,30 @@ Recommended first-test settings:
 - Water level: 45.
 - High mapping: image 65,535 -> Minecraft 190.
 
+Test 02 settings, currently preferred:
+
+- Map format: Minecraft 26.1 or later.
+- Invert: off.
+- Create as master dimension: off.
+- Scale: 300%.
+- Offset: 0, 0.
+- Build limits: -64 to 320.
+- Low mapping: image 0 -> Minecraft 70.
+- Water level: 50.
+- High mapping: image 65,535 -> Minecraft 150.
+- Export world border: centre 0, 0; size 2500.
+- Export game mode: Creative.
+- Export difficulty: Peaceful.
+- Allow cheats: on.
+- Include chest of goodies: off.
+- Generate structures: off.
+
 Theme:
 
 - -64: Sand.
 - 90: Coarse Dirt.
-- 135: Sandstone.
-- 170: Stone Mix.
+- 125: Sandstone for Test 02; 135 for Test 01.
+- 140: Stone Mix for Test 02; 170 for Test 01.
 
 Layers:
 
@@ -54,5 +72,20 @@ Current first test project:
 
 `world/Park - Jerusalem Terrain Test 01.world`
 
+Current preferred terrain baseline:
+
+`world/Park - Jerusalem Terrain Test 02.world`
+
+Test 02 lowered the elevation range to 80 blocks and felt more playable than Test 01.
+
 Commit WorldPainter `.world` source files when they represent useful milestones. Do not commit exported Minecraft save folders until the project has a storage/release plan.
 
+## Build Anchor Notes
+
+Record these after scouting the exported Minecraft map:
+
+- Spawn/orientation coordinates:
+- Jerusalem edge coordinates:
+- Wilderness path direction:
+- First camp coordinates:
+- Valley of Lemuel candidate coordinates:

@@ -12,9 +12,13 @@ Suggested local world name:
 
 ## WorldPainter Source
 
-Current terrain test source:
+Terrain test sources:
 
 `Park - Jerusalem Terrain Test 01.world`
+
+`Park - Jerusalem Terrain Test 02.world`
+
+Test 02 is the current preferred baseline because the 80-block elevation range feels more playable.
 
 ## First Session Checklist
 
