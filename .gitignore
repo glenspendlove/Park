@@ -1,0 +1,12 @@
+# Minecraft exported worlds and backups can become very large.
+saves/
+exports/
+backups/
+*.mcworld
+*.mca
+*.zip
+
+# Local/editor noise.
+.DS_Store
+Thumbs.db
+

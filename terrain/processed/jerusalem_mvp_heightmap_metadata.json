@@ -1,0 +1,32 @@
+{
+  "source": "C:\\Users\\glens\\Downloads\\n31_e035_1arc_v3.tif",
+  "source_format": "TIFF",
+  "source_size_pixels": [
+    3601,
+    3601
+  ],
+  "source_tile": "n31_e035_1arc_v3",
+  "source_crs": "WGS 84 / EPSG:4326",
+  "crop_bounds_decimal_degrees": {
+    "west_lon": 35.15,
+    "east_lon": 35.34,
+    "south_lat": 31.68,
+    "north_lat": 31.84
+  },
+  "crop_pixels": {
+    "left_col": 539,
+    "right_col_exclusive": 1225,
+    "top_row": 576,
+    "bottom_row_exclusive": 1153,
+    "width": 686,
+    "height": 577
+  },
+  "local_elevation_meters": {
+    "min": 114,
+    "max": 973,
+    "range": 859
+  },
+  "output_heightmap": "C:\\Users\\glens\\Documents\\Park\\terrain\\processed\\jerusalem_mvp_heightmap_16bit.png",
+  "output_preview": "C:\\Users\\glens\\Documents\\Park\\terrain\\processed\\jerusalem_mvp_heightmap_preview_8bit.png",
+  "normalization": "Local elevation min maps to 0, local elevation max maps to 65535."
+}
